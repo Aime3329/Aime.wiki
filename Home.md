@@ -1,1 +1,1 @@
-Welcome to the Aim- wiki!
+# Welcome !
