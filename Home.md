@@ -25,5 +25,5 @@ Ici Robert Lacerte, réviseur linguistique, explique sur radio Canada la difficu
 
 
 
-Pour plus d'informations, rendez-vous sur [sport & traduction] (https://traduc.com/blog/enjeux-sport-traduction/).
+
 
