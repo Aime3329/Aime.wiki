@@ -2,6 +2,10 @@
 
 ## Créer des liens
 
+### Liens diplomatiques
+
+Assurer une bonne compréhension de la culture de chacun
+
 ### Lien athlètes - public
 
 Interview
